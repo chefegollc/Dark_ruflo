@@ -99,7 +99,7 @@
     "@claude-flow/shared": "^3.0.0-alpha.7",
     "@noble/ed25519": "^2.1.0",
     "@ruvector/rabitq-wasm": "^0.1.0",
-    "semver": "^7.6.0"
+    "semver": "^7.8.6"
   },
   "optionalDependencies": {
     "@claude-flow/aidefence": "^3.0.2",
